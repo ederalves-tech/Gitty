@@ -1,0 +1,89 @@
+<!-- index.html -->
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Editor de Texto — Template</title>
+  <link rel="stylesheet" href="style.css" />
+  
+
+</head>
+<body>
+  <div class="app">
+    <header>
+      <div>
+        <h1>Editor de Texto</h1>
+        <div class="muted">Modelo HTML + CSS — edite o texto à direita</div>
+      </div>
+      <div class="toolbar" role="toolbar" aria-label="Ferramentas de edição">
+        <div class="group">
+          <button id="btn-bold" title="Negrito"><strong>B</strong></button>
+          <button id="btn-italic" title="Itálico"><em>I</em></button>
+          <button id="btn-underline" title="Sublinhado"><u>U</u></button>
+        </div>
+        <div class="group">
+          <button id="btn-left" title="Alinhar à esquerda">≡</button>
+          <button id="btn-center" title="Centralizar">≣</button>
+          <button id="btn-right" title="Alinhar à direita">≡</button>
+        </div>
+        <div class="group">
+          <select id="fontFamily" aria-label="Fonte">
+            <option value="inherit">Fonte (padrão)</option>
+            <option value="Georgia,serif">Georgia</option>
+            <option value="'Courier New',monospace">Courier New</option>
+            <option value="'Times New Roman',serif">Times New Roman</option>
+            <option value="Arial,Helvetica,sans-serif">Arial</option>
+          </select>
+          <input id="fontSize" type="number" min="10" max="72" value="16" title="Tamanho (px)" />
+          <input id="color" type="color" value="#0b1320" title="Cor do texto" />
+        </div>
+        <div class="group">
+          <button id="btn-clear" title="Limpar formatação">✖</button>
+          <button id="btn-download" class="btn-primary" title="Baixar como .txt">Baixar</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="panel" aria-label="Configurações">
+        <h3>Configurações rápidas</h3>
+        <div class="options">
+          <label class="row"><input id="togglePlaceholder" type="checkbox" checked /> Mostrar placeholder</label>
+          <label class="row">Espaçamento entre linhas: <select id="lineHeight"><option value="1">1</option><option value="1.2" selected>1.2</option><option value="1.5">1.5</option><option value="2">2</option></select></label>
+          <label class="row">Cor de fundo do editor: <input id="bgColor" type="color" value="#ffffff" /></label>
+          <label class="row">Largura do conteúdo: <input id="contentWidth" type="number" min="300" max="1200" value="720" /> px</label>
+          <div class="divider"></div>
+          <small class="muted">Dica: selecione texto e use os botões para aplicar formatação. Use o botão "Baixar" para exportar como .txt.</small>
+        </div>
+      </section>
+
+      <section>
+        <div class="panel" style="margin-bottom:8px">
+          <div id="editor" contenteditable="true" spellcheck="true" aria-label="Área de edição">
+            <h2>Seu título aqui</h2>
+            <p>Comece a escrever ou cole um texto aqui. Selecione trechos para aplicar negrito, itálico, sublinhado, mudar fonte e cor.</p>
+          </div>
+        </div>
+
+        <div class="panel" style="display:flex;align-items:center;justify-content:space-between">
+          <div class="muted">Tamanho atual: <span id="wordCount">0</span> palavras</div>
+          <div>
+            <button id="copyBtn">Copiar</button>
+            <button id="clearBtn">Limpar</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="muted">Template simples — personalize como quiser</div>
+      <div class="muted">Export: .txt</div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
